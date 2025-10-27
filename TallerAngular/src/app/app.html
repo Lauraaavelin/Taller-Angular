@@ -1,0 +1,9 @@
+
+
+<div class="row">
+    <div class="col-8"> 
+    <app-series-list (seleccionar)="mostrarDetalle($event)"></app-series-list>
+  </div>
+    <div class="col-4"><app-detalle [serieSeleccionada]="serieSeleccionada"></app-detalle>
+  </div>
+  </div>

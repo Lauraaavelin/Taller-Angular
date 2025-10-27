@@ -1,0 +1,8 @@
+<div *ngIf="serieSeleccionada" class="detalle-serie" class="card" style="width: 18rem;">
+  
+  <img [src]="serieSeleccionada.poster" alt="{{ serieSeleccionada.name }}" class="imagen-serie" />
+  <div class="card-body">
+  <h5><strong>{{serieSeleccionada.name}}</strong></h5>
+  <p><strong>Plataforma:</strong> {{ serieSeleccionada.channel }}</p>
+  <p><strong>Descripción:</strong> {{ serieSeleccionada.description }}</p>
+ </div></div>
